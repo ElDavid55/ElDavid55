@@ -6,7 +6,7 @@
 
 - 🌱 I’m currently learning Web Development and other programming languages
 - 📫 How to reach me: **david.calderon12@uabc.edu.mx**
-- ⚡ Fun fact: I have 2 cats 😺😺
+- ⚡ fact: I have 2 cats 😺😺
 
 <br>
 
